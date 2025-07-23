@@ -1,0 +1,15 @@
+spring.application.name=blog-apis
+
+spring.datasource.url=jdbc:mysql://localhost:3306/blog
+spring.datasource.username=db_username
+spring.datasource.password=db_password
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver   
+
+springdoc.swagger-ui.path=/swagger-ui.html
+springdoc.api-docs.path=/v3/api-docs
+springdoc.packages-to-scan=com.blog.apis
+
+app.jwt.secret=jwt-secret-key
+app.jwt.expiration=36000000
+
+project.image=uploads/post-images
